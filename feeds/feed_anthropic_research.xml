@@ -13,21 +13,7 @@
       <link>https://anthropic.com/research/feed_anthropic_research.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 22:00:20 +0000</lastBuildDate>
-    <item>
-      <title>Project Swap: What happens when agents trade for us?</title>
-      <link>https://www.anthropic.com/research/project-swap</link>
-      <description>Project Swap: What happens when agents trade for us?</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/project-swap</guid>
-      <category>Research</category>
-    </item>
-    <item>
-      <title>What do you want from AI?</title>
-      <link>https://www.anthropic.com/research/your-thoughts-on-ai</link>
-      <description>What do you want from AI?</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/your-thoughts-on-ai</guid>
-      <category>Research</category>
-    </item>
+    <lastBuildDate>Sun, 29 Nov 2026 02:52:50 +0000</lastBuildDate>
     <item>
       <title>What work can robots do?</title>
       <link>https://www.anthropic.com/research/what-work-can-robots-do</link>
@@ -152,6 +138,20 @@
       <link>https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines</link>
       <description>Updating our coordinated vulnerability disclosure policy timelines</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines</guid>
+      <category>Research</category>
+    </item>
+    <item>
+      <title>Working with AI</title>
+      <link>https://www.anthropic.com/research/working-with-ai</link>
+      <description>Working with AI</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/working-with-ai</guid>
+      <category>Research</category>
+    </item>
+    <item>
+      <title>Migrating our Messages API to Rust</title>
+      <link>https://www.anthropic.com/research/migrating-api-to-rust</link>
+      <description>Migrating our Messages API to Rust</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/migrating-api-to-rust</guid>
       <category>Research</category>
     </item>
     <item>
