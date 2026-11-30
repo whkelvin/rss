@@ -13,7 +13,19 @@
       <link>https://netflixtechblog.com/</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 10:52:04 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:51:08 +0000</lastBuildDate>
+    <item>
+      <title>How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet</title>
+      <link>https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da</link>
+      <description>Leo Isikdogan, Adam Davis, Francesco Luigi Giardiello, Benjamin Babcock, Carolyn Soo, Ananya Poddar, Nagendra Kamath, Patrick Hulce, Dao Mi, Pablo Delgado, Joseph McCormick, Paul Debevec</description>
+      <guid isPermaLink="false">https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da</guid>
+      <category>generative-ai</category>
+      <category>image-processing</category>
+      <category>machine-learning</category>
+      <category>computer-vision</category>
+      <category>media</category>
+      <pubDate>Mon, 30 Nov 2026 17:01:05 +0000</pubDate>
+    </item>
     <item>
       <title>Engineering AI Discover</title>
       <link>https://netflixtechblog.com/engineering-ai-discover-e244944cdc38</link>
@@ -110,18 +122,6 @@
       <category>data-engineering</category>
       <category>semantic-layer</category>
       <pubDate>Wed, 14 Oct 2026 19:59:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>Measuring the Impact of Personalized Recommendations</title>
-      <link>https://netflixtechblog.com/measuring-the-impact-of-personalized-recommendations-4c26be3a4d96</link>
-      <description>By Kevin Zielnicki, Guy Aridor, Aurélien Bibaut, Allen Tran, Winston Chou, and Nathan Kallus</description>
-      <guid isPermaLink="false">https://netflixtechblog.com/measuring-the-impact-of-personalized-recommendations-4c26be3a4d96</guid>
-      <category>economics</category>
-      <category>consumer-behavior</category>
-      <category>recommendation-system</category>
-      <category>recommender-systems</category>
-      <category>personalization</category>
-      <pubDate>Wed, 14 Oct 2026 19:57:43 +0000</pubDate>
     </item>
   </channel>
 </rss>
