@@ -13,14 +13,7 @@
       <link>https://anthropic.com/research/feed_anthropic_research.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:08:34 +0000</lastBuildDate>
-    <item>
-      <title>What work can robots do?</title>
-      <link>https://www.anthropic.com/research/what-work-can-robots-do</link>
-      <description>What work can robots do?</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/what-work-can-robots-do</guid>
-      <category>Research</category>
-    </item>
+    <lastBuildDate>Thu, 03 Dec 2026 15:28:25 +0000</lastBuildDate>
     <item>
       <title>Claude-shaped science</title>
       <link>https://www.anthropic.com/research/claude-shaped-science</link>
@@ -152,6 +145,13 @@
       <link>https://www.anthropic.com/research/migrating-api-to-rust</link>
       <description>Migrating our Messages API to Rust</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/migrating-api-to-rust</guid>
+      <category>Research</category>
+    </item>
+    <item>
+      <title>Wellbeing and AI use: A study of 2,000 Claude users</title>
+      <link>https://www.anthropic.com/research/wellbeing-ai-use</link>
+      <description>Wellbeing and AI use: A study of 2,000 Claude users</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/wellbeing-ai-use</guid>
       <category>Research</category>
     </item>
     <item>
