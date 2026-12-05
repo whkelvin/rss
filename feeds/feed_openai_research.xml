@@ -8,14 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 17:35:55 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:25:53 +0000</lastBuildDate>
     <item>
       <title>Research Acceleration Jagged Frontier</title>
       <link>https://openai.com/index/research-acceleration-jagged-frontier/</link>
       <description>Research Acceleration Jagged Frontier</description>
       <guid isPermaLink="false">https://openai.com/index/research-acceleration-jagged-frontier/</guid>
       <category>Research</category>
-      <pubDate>Fri, 04 Dec 2026 17:35:55 +0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 00:25:53 +0000</pubDate>
     </item>
     <item>
       <title>Advancing Independent Research Ai Alignment</title>
@@ -23,7 +23,15 @@
       <description>Advancing Independent Research Ai Alignment</description>
       <guid isPermaLink="false">https://openai.com/index/advancing-independent-research-ai-alignment/</guid>
       <category>Research</category>
-      <pubDate>Fri, 04 Dec 2026 17:35:55 +0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 00:25:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Scaling Ai Research for Complex Biological Data</title>
+      <link>https://openai.com/index/scaling-ai-research-for-complex-biological-data/</link>
+      <description>Scaling Ai Research for Complex Biological Data</description>
+      <guid isPermaLink="false">https://openai.com/index/scaling-ai-research-for-complex-biological-data/</guid>
+      <category>Research</category>
+      <pubDate>Fri, 04 Dec 2026 21:03:21 +0000</pubDate>
     </item>
     <item>
       <title>Accelerating Engineering for the Physical World</title>
@@ -288,14 +296,6 @@
       <guid isPermaLink="false">https://openai.com/index/browsecomp/</guid>
       <category>Research</category>
       <pubDate>Thu, 12 Nov 2026 22:33:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Scaling Ai Research for Complex Biological Data</title>
-      <link>https://openai.com/index/scaling-ai-research-for-complex-biological-data/</link>
-      <description>Scaling Ai Research for Complex Biological Data</description>
-      <guid isPermaLink="false">https://openai.com/index/scaling-ai-research-for-complex-biological-data/</guid>
-      <category>Research</category>
-      <pubDate>Thu, 12 Nov 2026 22:13:46 +0000</pubDate>
     </item>
     <item>
       <title>New Result Theoretical Physics</title>
