@@ -13,7 +13,19 @@
       <link>https://netflixtechblog.com/</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 14:31:01 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 03:54:53 +0000</lastBuildDate>
+    <item>
+      <title>To Catch an Uplift: Measuring the Impact of Ads on Netflix</title>
+      <link>https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d</link>
+      <description>ByColin Gray,Qianwei Shen,Yan Yang</description>
+      <guid isPermaLink="false">https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d</guid>
+      <category>surveys</category>
+      <category>causal-inference</category>
+      <category>advertising</category>
+      <category>experimentation</category>
+      <category>data-science</category>
+      <pubDate>Mon, 07 Dec 2026 17:01:02 +0000</pubDate>
+    </item>
     <item>
       <title>How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet</title>
       <link>https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da</link>
@@ -110,18 +122,6 @@
       <category>netflix</category>
       <category>foundation-models</category>
       <pubDate>Wed, 14 Oct 2026 20:02:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>DataJunction as Netflix’s answer to the missing piece of the modern data stack</title>
-      <link>https://netflixtechblog.com/datajunction-as-netflixs-answer-to-the-missing-piece-of-the-modern-data-stack-92af926b40a5</link>
-      <description>byOlek Gorajek,Samuel Redai,Yian Shang</description>
-      <guid isPermaLink="false">https://netflixtechblog.com/datajunction-as-netflixs-answer-to-the-missing-piece-of-the-modern-data-stack-92af926b40a5</guid>
-      <category>analytics</category>
-      <category>modern-data-stack</category>
-      <category>open-source</category>
-      <category>data-engineering</category>
-      <category>semantic-layer</category>
-      <pubDate>Wed, 14 Oct 2026 19:59:08 +0000</pubDate>
     </item>
   </channel>
 </rss>
