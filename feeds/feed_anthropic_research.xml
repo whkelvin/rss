@@ -13,14 +13,7 @@
       <link>https://anthropic.com/research/feed_anthropic_research.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 15:05:14 +0000</lastBuildDate>
-    <item>
-      <title>Redesigning source control at Anthropic</title>
-      <link>https://www.anthropic.com/research/redesigning-source-control</link>
-      <description>Redesigning source control at Anthropic</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/redesigning-source-control</guid>
-      <category>Research</category>
-    </item>
+    <lastBuildDate>Wed, 09 Dec 2026 01:34:39 +0000</lastBuildDate>
     <item>
       <title>Designing more efficient quantum circuits with Claude</title>
       <link>https://www.anthropic.com/research/designing-efficient-quantum-circuits</link>
@@ -152,6 +145,13 @@
       <link>https://www.anthropic.com/research/social-science-rct</link>
       <description>Can coding agents accelerate social science?</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/social-science-rct</guid>
+      <category>Research</category>
+    </item>
+    <item>
+      <title>A new dwarf planet, hidden in public data</title>
+      <link>https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data</link>
+      <description>A new dwarf planet, hidden in public data</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data</guid>
       <category>Research</category>
     </item>
     <item>
