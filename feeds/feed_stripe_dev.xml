@@ -13,7 +13,7 @@
       <link>https://stripe.dev/</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 01:34:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:00:11 +0000</lastBuildDate>
     <item>
       <title>Stripe evals: Measuring real-world coding agent performance</title>
       <link>https://stripe.dev/blog/stripe-integration-evals-methodology</link>
@@ -25,6 +25,15 @@
       <category>Machine Learning</category>
       <category>Testing</category>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Billing customizations: change how discounts are applied</title>
+      <link>https://stripe.dev/blog/billing-customizations-change-how-discounts-are-applied</link>
+      <description>Standard Stripe coupons apply a fixed amount or percent off a product. When your discounting strategy is more specific - price-targeted offers, BOGO, interval-aware discounts, or caps that follow your prices - you can customize discount calculation in Billing. Start with dashboard-authored coupons, or write a TypeScript script that runs during the discount calculation extension point.</description>
+      <guid isPermaLink="false">https://stripe.dev/blog/billing-customizations-change-how-discounts-are-applied</guid>
+      <category>Billing</category>
+      <category>Extensibility</category>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Build richer Stripe apps with the right integration approach</title>
@@ -132,14 +141,6 @@
       <guid isPermaLink="false">https://stripe.dev/blog/fund-segregation-stripe-connect</guid>
       <category>Connect</category>
       <pubDate>Thu, 02 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Introducing a better way to process Stripe's thin events</title>
-      <link>https://stripe.dev/blog/event-notification-handlers-thin-events</link>
-      <description>Event destinations are central to Stripe integrations but hard to get right. Event notification handlers encapsulate the setup and wiring, letting you focus on business logic and surface errors at development time instead of in production.</description>
-      <guid isPermaLink="false">https://stripe.dev/blog/event-notification-handlers-thin-events</guid>
-      <category>Event Destinations</category>
-      <pubDate>Wed, 24 Jun 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
