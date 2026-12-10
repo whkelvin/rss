@@ -13,21 +13,7 @@
       <link>https://anthropic.com/research/feed_anthropic_research.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:00:09 +0000</lastBuildDate>
-    <item>
-      <title>Designing more efficient quantum circuits with Claude</title>
-      <link>https://www.anthropic.com/research/designing-efficient-quantum-circuits</link>
-      <description>Designing more efficient quantum circuits with Claude</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/designing-efficient-quantum-circuits</guid>
-      <category>Research</category>
-    </item>
-    <item>
-      <title>The AI expectations gap</title>
-      <link>https://www.anthropic.com/research/ai-expectations-gap</link>
-      <description>The AI expectations gap</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/ai-expectations-gap</guid>
-      <category>Research</category>
-    </item>
+    <lastBuildDate>Thu, 10 Dec 2026 20:34:29 +0000</lastBuildDate>
     <item>
       <title>How employment is changing at Anthropic</title>
       <link>https://www.anthropic.com/research/employment-at-anthropic</link>
@@ -152,6 +138,13 @@
       <link>https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data</link>
       <description>A new dwarf planet, hidden in public data</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data</guid>
+      <category>Research</category>
+    </item>
+    <item>
+      <title>The political economy of multi-agent governance</title>
+      <link>https://www.anthropic.com/research/multi-agent-governance</link>
+      <description>The political economy of multi-agent governance</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/multi-agent-governance</guid>
       <category>Research</category>
     </item>
     <item>
