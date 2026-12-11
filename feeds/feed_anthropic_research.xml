@@ -13,14 +13,7 @@
       <link>https://anthropic.com/research/feed_anthropic_research.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 20:34:29 +0000</lastBuildDate>
-    <item>
-      <title>How employment is changing at Anthropic</title>
-      <link>https://www.anthropic.com/research/employment-at-anthropic</link>
-      <description>How employment is changing at Anthropic</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/employment-at-anthropic</guid>
-      <category>Research</category>
-    </item>
+    <lastBuildDate>Fri, 11 Dec 2026 10:46:28 +0000</lastBuildDate>
     <item>
       <title>Working at the frontier shapes expectations for the future</title>
       <link>https://www.anthropic.com/research/expectations-for-the-future</link>
@@ -145,6 +138,13 @@
       <link>https://www.anthropic.com/research/multi-agent-governance</link>
       <description>The political economy of multi-agent governance</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/multi-agent-governance</guid>
+      <category>Research</category>
+    </item>
+    <item>
+      <title>Understanding the acceleration in AI capabilities</title>
+      <link>https://www.anthropic.com/research/acceleration-in-ai-capabilities</link>
+      <description>Understanding the acceleration in AI capabilities</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/acceleration-in-ai-capabilities</guid>
       <category>Research</category>
     </item>
     <item>
