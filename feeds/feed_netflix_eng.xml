@@ -13,7 +13,19 @@
       <link>https://netflixtechblog.com/</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 10:44:51 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 03:54:38 +0000</lastBuildDate>
+    <item>
+      <title>Inference in Netflix’s Model Serving: From Classical ML to LLMs</title>
+      <link>https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1</link>
+      <description>How inference evolved from in-process execution to a unified service built on Triton and the Open Inference Protocol</description>
+      <guid isPermaLink="false">https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1</guid>
+      <category>platform-engineering</category>
+      <category>inference</category>
+      <category>distributed-systems</category>
+      <category>machine-learning</category>
+      <category>model-serving</category>
+      <pubDate>Fri, 11 Dec 2026 17:01:03 +0000</pubDate>
+    </item>
     <item>
       <title>To Catch an Uplift: Measuring the Impact of Ads on Netflix</title>
       <link>https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d</link>
@@ -110,18 +122,6 @@
       <category>genai</category>
       <category>observability</category>
       <pubDate>Fri, 16 Oct 2026 16:01:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>Integrating Netflix’s Foundation Model into Personalization applications</title>
-      <link>https://netflixtechblog.com/integrating-netflixs-foundation-model-into-personalization-applications-cf176b5860eb</link>
-      <description>Authors:Divya Gadde,Ko-Jen Hsiao,Dhaval PatelandMoumita Bhattacharya</description>
-      <guid isPermaLink="false">https://netflixtechblog.com/integrating-netflixs-foundation-model-into-personalization-applications-cf176b5860eb</guid>
-      <category>machine-learning</category>
-      <category>embedding</category>
-      <category>transformer-model</category>
-      <category>netflix</category>
-      <category>foundation-models</category>
-      <pubDate>Wed, 14 Oct 2026 20:02:22 +0000</pubDate>
     </item>
   </channel>
 </rss>
