@@ -13,7 +13,7 @@
       <link>https://anthropic.com/research/feed_anthropic_research.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 10:46:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:08:11 +0000</lastBuildDate>
     <item>
       <title>Working at the frontier shapes expectations for the future</title>
       <link>https://www.anthropic.com/research/expectations-for-the-future</link>
@@ -47,6 +47,13 @@
       <link>https://www.anthropic.com/research/provable-inference</link>
       <description>Progress on provable inference for large language models</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/provable-inference</guid>
+      <category>Research</category>
+    </item>
+    <item>
+      <title>Investigating vault particles with Claude</title>
+      <link>https://www.anthropic.com/research/investigating-vault-particles-with-claude</link>
+      <description>Investigating vault particles with Claude</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/investigating-vault-particles-with-claude</guid>
       <category>Research</category>
     </item>
     <item>
@@ -124,20 +131,6 @@
       <link>https://www.anthropic.com/research/social-science-rct</link>
       <description>Can coding agents accelerate social science?</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/social-science-rct</guid>
-      <category>Research</category>
-    </item>
-    <item>
-      <title>A new dwarf planet, hidden in public data</title>
-      <link>https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data</link>
-      <description>A new dwarf planet, hidden in public data</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data</guid>
-      <category>Research</category>
-    </item>
-    <item>
-      <title>The political economy of multi-agent governance</title>
-      <link>https://www.anthropic.com/research/multi-agent-governance</link>
-      <description>The political economy of multi-agent governance</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/multi-agent-governance</guid>
       <category>Research</category>
     </item>
     <item>
