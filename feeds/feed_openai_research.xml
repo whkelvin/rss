@@ -8,14 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 15:06:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:21:35 +0000</lastBuildDate>
     <item>
       <title>Research Acceleration Jagged Frontier</title>
       <link>https://openai.com/index/research-acceleration-jagged-frontier/</link>
       <description>Research Acceleration Jagged Frontier</description>
       <guid isPermaLink="false">https://openai.com/index/research-acceleration-jagged-frontier/</guid>
       <category>Research</category>
-      <pubDate>Mon, 14 Dec 2026 15:06:21 +0000</pubDate>
+      <pubDate>Tue, 15 Dec 2026 12:21:35 +0000</pubDate>
     </item>
     <item>
       <title>Advancing Independent Research Ai Alignment</title>
@@ -23,7 +23,15 @@
       <description>Advancing Independent Research Ai Alignment</description>
       <guid isPermaLink="false">https://openai.com/index/advancing-independent-research-ai-alignment/</guid>
       <category>Research</category>
-      <pubDate>Mon, 14 Dec 2026 15:06:21 +0000</pubDate>
+      <pubDate>Tue, 15 Dec 2026 12:21:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>Expanding Chatgpt for Academic Researchers</title>
+      <link>https://openai.com/index/expanding-chatgpt-for-academic-researchers/</link>
+      <description>Expanding Chatgpt for Academic Researchers</description>
+      <guid isPermaLink="false">https://openai.com/index/expanding-chatgpt-for-academic-researchers/</guid>
+      <category>Research</category>
+      <pubDate>Tue, 15 Dec 2026 10:46:57 +0000</pubDate>
     </item>
     <item>
       <title>Reconstructing Molecular Structures With Ai</title>
@@ -31,7 +39,7 @@
       <description>Reconstructing Molecular Structures With Ai</description>
       <guid isPermaLink="false">https://openai.com/index/reconstructing-molecular-structures-with-ai/</guid>
       <category>Research</category>
-      <pubDate>Mon, 14 Dec 2026 14:55:33 +0000</pubDate>
+      <pubDate>Tue, 15 Dec 2026 10:01:53 +0000</pubDate>
     </item>
     <item>
       <title>Sharing Ai Progress in Mathematics</title>
@@ -39,7 +47,7 @@
       <description>Sharing Ai Progress in Mathematics</description>
       <guid isPermaLink="false">https://openai.com/index/sharing-ai-progress-in-mathematics/</guid>
       <category>Research</category>
-      <pubDate>Mon, 14 Dec 2026 13:46:29 +0000</pubDate>
+      <pubDate>Tue, 15 Dec 2026 09:04:31 +0000</pubDate>
     </item>
     <item>
       <title>Gpt 6 Astra</title>
@@ -112,14 +120,6 @@
       <guid isPermaLink="false">https://openai.com/index/advancing-chip-design-with-our-models/</guid>
       <category>Research</category>
       <pubDate>Fri, 11 Dec 2026 19:05:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Expanding Chatgpt for Academic Researchers</title>
-      <link>https://openai.com/index/expanding-chatgpt-for-academic-researchers/</link>
-      <description>Expanding Chatgpt for Academic Researchers</description>
-      <guid isPermaLink="false">https://openai.com/index/expanding-chatgpt-for-academic-researchers/</guid>
-      <category>Research</category>
-      <pubDate>Fri, 11 Dec 2026 19:05:25 +0000</pubDate>
     </item>
     <item>
       <title>Model Misalignment Reporting Framework</title>
