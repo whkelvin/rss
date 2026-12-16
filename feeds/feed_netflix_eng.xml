@@ -13,7 +13,27 @@
       <link>https://netflixtechblog.com/</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:21:33 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:15:48 +0000</lastBuildDate>
+    <item>
+      <title>Isolating, observing and controlling AI agents</title>
+      <link>https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7</link>
+      <description>How Netflix sandboxed agents without slowing developers down</description>
+      <guid isPermaLink="false">https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7</guid>
+      <category>agent-sandbox</category>
+      <pubDate>Tue, 15 Dec 2026 18:05:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Netflix Sees Inside GenAI Requests</title>
+      <link>https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a</link>
+      <description>ByDharamendra Kumar,Luis PolloandDavid Leen.</description>
+      <guid isPermaLink="false">https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a</guid>
+      <category>distributed-systems</category>
+      <category>artificial-intelligence</category>
+      <category>observability</category>
+      <category>data-analysis</category>
+      <category>genai</category>
+      <pubDate>Tue, 15 Dec 2026 18:05:43 +0000</pubDate>
+    </item>
     <item>
       <title>Inference in Netflix’s Model Serving: From Classical ML to LLMs</title>
       <link>https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1</link>
@@ -99,29 +119,6 @@
       <category>code-analysis</category>
       <category>java</category>
       <pubDate>Fri, 23 Oct 2026 18:32:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>Single-tenant Titus: VM-level isolation on a multi-tenant container platform</title>
-      <link>https://netflixtechblog.com/single-tenant-titus-vm-level-isolation-on-a-multi-tenant-container-platform-6d8b1909d163</link>
-      <description>Samartha Chandrashekar&amp;Nick Parker</description>
-      <guid isPermaLink="false">https://netflixtechblog.com/single-tenant-titus-vm-level-isolation-on-a-multi-tenant-container-platform-6d8b1909d163</guid>
-      <category>containers</category>
-      <category>virtual-machine</category>
-      <category>kubernetes</category>
-      <category>isolation</category>
-      <category>compute-platform</category>
-      <pubDate>Thu, 22 Oct 2026 22:19:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ontology-Driven Observability: Building an End-to-End Knowledge Graph at Netflix Scale</title>
-      <link>https://netflixtechblog.com/ontology-driven-observability-building-an-end-to-end-knowledge-graph-at-netflix-scale-421392cf5adf</link>
-      <description>Prasanna Vijayanathan,Renzo Sanchez-Silva</description>
-      <guid isPermaLink="false">https://netflixtechblog.com/ontology-driven-observability-building-an-end-to-end-knowledge-graph-at-netflix-scale-421392cf5adf</guid>
-      <category>knowledge-graph</category>
-      <category>ontology</category>
-      <category>genai</category>
-      <category>observability</category>
-      <pubDate>Fri, 16 Oct 2026 16:01:02 +0000</pubDate>
     </item>
   </channel>
 </rss>

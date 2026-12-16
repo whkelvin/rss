@@ -8,14 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:21:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:16:03 +0000</lastBuildDate>
     <item>
       <title>Research Acceleration Jagged Frontier</title>
       <link>https://openai.com/index/research-acceleration-jagged-frontier/</link>
       <description>Research Acceleration Jagged Frontier</description>
       <guid isPermaLink="false">https://openai.com/index/research-acceleration-jagged-frontier/</guid>
       <category>Research</category>
-      <pubDate>Tue, 15 Dec 2026 12:21:35 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 06:16:03 +0000</pubDate>
     </item>
     <item>
       <title>Advancing Independent Research Ai Alignment</title>
@@ -23,23 +23,63 @@
       <description>Advancing Independent Research Ai Alignment</description>
       <guid isPermaLink="false">https://openai.com/index/advancing-independent-research-ai-alignment/</guid>
       <category>Research</category>
-      <pubDate>Tue, 15 Dec 2026 12:21:35 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 06:16:03 +0000</pubDate>
     </item>
     <item>
-      <title>Expanding Chatgpt for Academic Researchers</title>
-      <link>https://openai.com/index/expanding-chatgpt-for-academic-researchers/</link>
-      <description>Expanding Chatgpt for Academic Researchers</description>
-      <guid isPermaLink="false">https://openai.com/index/expanding-chatgpt-for-academic-researchers/</guid>
+      <title>Perplexity and Intelligence</title>
+      <link>https://openai.com/index/perplexity-and-intelligence/</link>
+      <description>Perplexity and Intelligence</description>
+      <guid isPermaLink="false">https://openai.com/index/perplexity-and-intelligence/</guid>
       <category>Research</category>
-      <pubDate>Tue, 15 Dec 2026 10:46:57 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 05:50:40 +0000</pubDate>
     </item>
     <item>
-      <title>Reconstructing Molecular Structures With Ai</title>
-      <link>https://openai.com/index/reconstructing-molecular-structures-with-ai/</link>
-      <description>Reconstructing Molecular Structures With Ai</description>
-      <guid isPermaLink="false">https://openai.com/index/reconstructing-molecular-structures-with-ai/</guid>
+      <title>Research Acceleration View Inside Openai</title>
+      <link>https://openai.com/index/research-acceleration-view-inside-openai/</link>
+      <description>Research Acceleration View Inside Openai</description>
+      <guid isPermaLink="false">https://openai.com/index/research-acceleration-view-inside-openai/</guid>
       <category>Research</category>
-      <pubDate>Tue, 15 Dec 2026 10:01:53 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 05:50:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Model Misalignment Reporting Framework</title>
+      <link>https://openai.com/index/model-misalignment-reporting-framework/</link>
+      <description>Model Misalignment Reporting Framework</description>
+      <guid isPermaLink="false">https://openai.com/index/model-misalignment-reporting-framework/</guid>
+      <category>Research</category>
+      <pubDate>Wed, 16 Dec 2026 05:50:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing the Model Spec</title>
+      <link>https://openai.com/index/introducing-the-model-spec/</link>
+      <description>Introducing the Model Spec</description>
+      <guid isPermaLink="false">https://openai.com/index/introducing-the-model-spec/</guid>
+      <category>Research</category>
+      <pubDate>Wed, 16 Dec 2026 05:50:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>An Alien Mind</title>
+      <link>https://openai.com/index/an-alien-mind/</link>
+      <description>An Alien Mind</description>
+      <guid isPermaLink="false">https://openai.com/index/an-alien-mind/</guid>
+      <category>Research</category>
+      <pubDate>Wed, 16 Dec 2026 05:50:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>Reasoning Models Chain of Thought Controllability</title>
+      <link>https://openai.com/index/reasoning-models-chain-of-thought-controllability/</link>
+      <description>Reasoning Models Chain of Thought Controllability</description>
+      <guid isPermaLink="false">https://openai.com/index/reasoning-models-chain-of-thought-controllability/</guid>
+      <category>Research</category>
+      <pubDate>Wed, 16 Dec 2026 05:50:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dynamic Weird Machine Programming</title>
+      <link>https://openai.com/index/dynamic-weird-machine-programming/</link>
+      <description>Dynamic Weird Machine Programming</description>
+      <guid isPermaLink="false">https://openai.com/index/dynamic-weird-machine-programming/</guid>
+      <category>Research</category>
+      <pubDate>Wed, 16 Dec 2026 05:20:15 +0000</pubDate>
     </item>
     <item>
       <title>Sharing Ai Progress in Mathematics</title>
@@ -47,7 +87,79 @@
       <description>Sharing Ai Progress in Mathematics</description>
       <guid isPermaLink="false">https://openai.com/index/sharing-ai-progress-in-mathematics/</guid>
       <category>Research</category>
-      <pubDate>Tue, 15 Dec 2026 09:04:31 +0000</pubDate>
+      <pubDate>Tue, 15 Dec 2026 23:31:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>Chatgpt Expanding World of Work</title>
+      <link>https://openai.com/index/chatgpt-expanding-world-of-work/</link>
+      <description>Chatgpt Expanding World of Work</description>
+      <guid isPermaLink="false">https://openai.com/index/chatgpt-expanding-world-of-work/</guid>
+      <category>Research</category>
+      <pubDate>Tue, 15 Dec 2026 21:05:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>Chatgpt for Academic Researchers</title>
+      <link>https://openai.com/index/chatgpt-for-academic-researchers/</link>
+      <description>Chatgpt for Academic Researchers</description>
+      <guid isPermaLink="false">https://openai.com/index/chatgpt-for-academic-researchers/</guid>
+      <category>Research</category>
+      <pubDate>Tue, 15 Dec 2026 21:05:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>Expanding Chatgpt for Academic Researchers</title>
+      <link>https://openai.com/index/expanding-chatgpt-for-academic-researchers/</link>
+      <description>Expanding Chatgpt for Academic Researchers</description>
+      <guid isPermaLink="false">https://openai.com/index/expanding-chatgpt-for-academic-researchers/</guid>
+      <category>Research</category>
+      <pubDate>Tue, 15 Dec 2026 21:05:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>Reconstructing Molecular Structures With Ai</title>
+      <link>https://openai.com/index/reconstructing-molecular-structures-with-ai/</link>
+      <description>Reconstructing Molecular Structures With Ai</description>
+      <guid isPermaLink="false">https://openai.com/index/reconstructing-molecular-structures-with-ai/</guid>
+      <category>Research</category>
+      <pubDate>Tue, 15 Dec 2026 18:03:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>Separating Signal From Noise Coding Evaluations</title>
+      <link>https://openai.com/index/separating-signal-from-noise-coding-evaluations/</link>
+      <description>Separating Signal From Noise Coding Evaluations</description>
+      <guid isPermaLink="false">https://openai.com/index/separating-signal-from-noise-coding-evaluations/</guid>
+      <category>Research</category>
+      <pubDate>Tue, 15 Dec 2026 14:20:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing Medchembench</title>
+      <link>https://openai.com/index/introducing-medchembench/</link>
+      <description>Introducing Medchembench</description>
+      <guid isPermaLink="false">https://openai.com/index/introducing-medchembench/</guid>
+      <category>Research</category>
+      <pubDate>Tue, 15 Dec 2026 14:20:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>Advancing Chip Design With Our Models</title>
+      <link>https://openai.com/index/advancing-chip-design-with-our-models/</link>
+      <description>Advancing Chip Design With Our Models</description>
+      <guid isPermaLink="false">https://openai.com/index/advancing-chip-design-with-our-models/</guid>
+      <category>Research</category>
+      <pubDate>Tue, 15 Dec 2026 14:20:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Science at the Frontier</title>
+      <link>https://openai.com/index/science-at-the-frontier/</link>
+      <description>Science at the Frontier</description>
+      <guid isPermaLink="false">https://openai.com/index/science-at-the-frontier/</guid>
+      <category>Research</category>
+      <pubDate>Tue, 15 Dec 2026 14:20:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>Navier Stokes Solution</title>
+      <link>https://openai.com/index/navier-stokes-solution/</link>
+      <description>Navier Stokes Solution</description>
+      <guid isPermaLink="false">https://openai.com/index/navier-stokes-solution/</guid>
+      <category>Research</category>
+      <pubDate>Tue, 15 Dec 2026 14:20:19 +0000</pubDate>
     </item>
     <item>
       <title>Gpt 6 Astra</title>
@@ -55,7 +167,15 @@
       <description>Gpt 6 Astra</description>
       <guid isPermaLink="false">https://openai.com/index/gpt-6-astra/</guid>
       <category>Research</category>
-      <pubDate>Fri, 11 Dec 2026 19:38:47 +0000</pubDate>
+      <pubDate>Tue, 15 Dec 2026 14:20:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>Lifeval</title>
+      <link>https://openai.com/index/lifeval/</link>
+      <description>Lifeval</description>
+      <guid isPermaLink="false">https://openai.com/index/lifeval/</guid>
+      <category>Research</category>
+      <pubDate>Tue, 15 Dec 2026 14:20:14 +0000</pubDate>
     </item>
     <item>
       <title>Introducing Gpt 6 Sol and Luna</title>
@@ -66,100 +186,12 @@
       <pubDate>Fri, 11 Dec 2026 19:25:01 +0000</pubDate>
     </item>
     <item>
-      <title>Lifeval</title>
-      <link>https://openai.com/index/lifeval/</link>
-      <description>Lifeval</description>
-      <guid isPermaLink="false">https://openai.com/index/lifeval/</guid>
-      <category>Research</category>
-      <pubDate>Fri, 11 Dec 2026 19:06:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>Perplexity and Intelligence</title>
-      <link>https://openai.com/index/perplexity-and-intelligence/</link>
-      <description>Perplexity and Intelligence</description>
-      <guid isPermaLink="false">https://openai.com/index/perplexity-and-intelligence/</guid>
-      <category>Research</category>
-      <pubDate>Fri, 11 Dec 2026 19:06:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Introducing Medchembench</title>
-      <link>https://openai.com/index/introducing-medchembench/</link>
-      <description>Introducing Medchembench</description>
-      <guid isPermaLink="false">https://openai.com/index/introducing-medchembench/</guid>
-      <category>Research</category>
-      <pubDate>Fri, 11 Dec 2026 19:05:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Science at the Frontier</title>
-      <link>https://openai.com/index/science-at-the-frontier/</link>
-      <description>Science at the Frontier</description>
-      <guid isPermaLink="false">https://openai.com/index/science-at-the-frontier/</guid>
-      <category>Research</category>
-      <pubDate>Fri, 11 Dec 2026 19:05:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>Chatgpt for Academic Researchers</title>
-      <link>https://openai.com/index/chatgpt-for-academic-researchers/</link>
-      <description>Chatgpt for Academic Researchers</description>
-      <guid isPermaLink="false">https://openai.com/index/chatgpt-for-academic-researchers/</guid>
-      <category>Research</category>
-      <pubDate>Fri, 11 Dec 2026 19:05:34 +0000</pubDate>
-    </item>
-    <item>
       <title>How Two Settings Tripled Our Arc Agi 3 Scores</title>
       <link>https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores/</link>
       <description>How Two Settings Tripled Our Arc Agi 3 Scores</description>
       <guid isPermaLink="false">https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores/</guid>
       <category>Research</category>
       <pubDate>Fri, 11 Dec 2026 19:05:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>Advancing Chip Design With Our Models</title>
-      <link>https://openai.com/index/advancing-chip-design-with-our-models/</link>
-      <description>Advancing Chip Design With Our Models</description>
-      <guid isPermaLink="false">https://openai.com/index/advancing-chip-design-with-our-models/</guid>
-      <category>Research</category>
-      <pubDate>Fri, 11 Dec 2026 19:05:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Model Misalignment Reporting Framework</title>
-      <link>https://openai.com/index/model-misalignment-reporting-framework/</link>
-      <description>Model Misalignment Reporting Framework</description>
-      <guid isPermaLink="false">https://openai.com/index/model-misalignment-reporting-framework/</guid>
-      <category>Research</category>
-      <pubDate>Fri, 11 Dec 2026 19:05:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>Separating Signal From Noise Coding Evaluations</title>
-      <link>https://openai.com/index/separating-signal-from-noise-coding-evaluations/</link>
-      <description>Separating Signal From Noise Coding Evaluations</description>
-      <guid isPermaLink="false">https://openai.com/index/separating-signal-from-noise-coding-evaluations/</guid>
-      <category>Research</category>
-      <pubDate>Fri, 11 Dec 2026 19:05:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>Navier Stokes Solution</title>
-      <link>https://openai.com/index/navier-stokes-solution/</link>
-      <description>Navier Stokes Solution</description>
-      <guid isPermaLink="false">https://openai.com/index/navier-stokes-solution/</guid>
-      <category>Research</category>
-      <pubDate>Fri, 11 Dec 2026 19:05:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>An Alien Mind</title>
-      <link>https://openai.com/index/an-alien-mind/</link>
-      <description>An Alien Mind</description>
-      <guid isPermaLink="false">https://openai.com/index/an-alien-mind/</guid>
-      <category>Research</category>
-      <pubDate>Fri, 11 Dec 2026 19:05:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Chatgpt Expanding World of Work</title>
-      <link>https://openai.com/index/chatgpt-expanding-world-of-work/</link>
-      <description>Chatgpt Expanding World of Work</description>
-      <guid isPermaLink="false">https://openai.com/index/chatgpt-expanding-world-of-work/</guid>
-      <category>Research</category>
-      <pubDate>Thu, 10 Dec 2026 20:12:44 +0000</pubDate>
     </item>
     <item>
       <title>Understanding Neural Networks Through Sparse Circuits</title>
@@ -248,30 +280,6 @@
       <guid isPermaLink="false">https://openai.com/index/strengthening-societal-resilience-with-rosalind-biodefense/</guid>
       <category>Research</category>
       <pubDate>Thu, 03 Dec 2026 18:25:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>Research Acceleration View Inside Openai</title>
-      <link>https://openai.com/index/research-acceleration-view-inside-openai/</link>
-      <description>Research Acceleration View Inside Openai</description>
-      <guid isPermaLink="false">https://openai.com/index/research-acceleration-view-inside-openai/</guid>
-      <category>Research</category>
-      <pubDate>Wed, 02 Dec 2026 20:11:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>Reasoning Models Chain of Thought Controllability</title>
-      <link>https://openai.com/index/reasoning-models-chain-of-thought-controllability/</link>
-      <description>Reasoning Models Chain of Thought Controllability</description>
-      <guid isPermaLink="false">https://openai.com/index/reasoning-models-chain-of-thought-controllability/</guid>
-      <category>Research</category>
-      <pubDate>Wed, 02 Dec 2026 20:10:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Introducing the Model Spec</title>
-      <link>https://openai.com/index/introducing-the-model-spec/</link>
-      <description>Introducing the Model Spec</description>
-      <guid isPermaLink="false">https://openai.com/index/introducing-the-model-spec/</guid>
-      <category>Research</category>
-      <pubDate>Wed, 02 Dec 2026 20:03:34 +0000</pubDate>
     </item>
     <item>
       <title>Introducing Indqa</title>
