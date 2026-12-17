@@ -13,14 +13,7 @@
       <link>https://anthropic.com/research/feed_anthropic_research.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 04:06:26 +0000</lastBuildDate>
-    <item>
-      <title>How AI agents shape experts’ judgment calls</title>
-      <link>https://www.anthropic.com/research/agents-judgment-calls</link>
-      <description>How AI agents shape experts’ judgment calls</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/agents-judgment-calls</guid>
-      <category>Research</category>
-    </item>
+    <lastBuildDate>Thu, 17 Dec 2026 21:40:59 +0000</lastBuildDate>
     <item>
       <title>Early progress on accelerating drug development with Claude</title>
       <link>https://www.anthropic.com/research/early-progress-drug-development</link>
@@ -131,6 +124,13 @@
       <link>https://www.anthropic.com/research/social-science-rct</link>
       <description>Can coding agents accelerate social science?</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/social-science-rct</guid>
+      <category>Research</category>
+    </item>
+    <item>
+      <title>The political economy of multi-agent governance</title>
+      <link>https://www.anthropic.com/research/multi-agent-governance</link>
+      <description>The political economy of multi-agent governance</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/multi-agent-governance</guid>
       <category>Research</category>
     </item>
     <item>
