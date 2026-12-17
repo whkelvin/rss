@@ -8,14 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 04:06:12 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:24:02 +0000</lastBuildDate>
     <item>
       <title>Research Acceleration Jagged Frontier</title>
       <link>https://openai.com/index/research-acceleration-jagged-frontier/</link>
       <description>Research Acceleration Jagged Frontier</description>
       <guid isPermaLink="false">https://openai.com/index/research-acceleration-jagged-frontier/</guid>
       <category>Research</category>
-      <pubDate>Thu, 17 Dec 2026 04:06:12 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 11:24:02 +0000</pubDate>
     </item>
     <item>
       <title>Advancing Independent Research Ai Alignment</title>
@@ -23,15 +23,7 @@
       <description>Advancing Independent Research Ai Alignment</description>
       <guid isPermaLink="false">https://openai.com/index/advancing-independent-research-ai-alignment/</guid>
       <category>Research</category>
-      <pubDate>Thu, 17 Dec 2026 04:06:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Dynamic Weird Machine Programming</title>
-      <link>https://openai.com/index/dynamic-weird-machine-programming/</link>
-      <description>Dynamic Weird Machine Programming</description>
-      <guid isPermaLink="false">https://openai.com/index/dynamic-weird-machine-programming/</guid>
-      <category>Research</category>
-      <pubDate>Thu, 17 Dec 2026 00:32:01 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 11:24:02 +0000</pubDate>
     </item>
     <item>
       <title>Perplexity and Intelligence</title>
@@ -39,31 +31,7 @@
       <description>Perplexity and Intelligence</description>
       <guid isPermaLink="false">https://openai.com/index/perplexity-and-intelligence/</guid>
       <category>Research</category>
-      <pubDate>Wed, 16 Dec 2026 22:43:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Research Acceleration View Inside Openai</title>
-      <link>https://openai.com/index/research-acceleration-view-inside-openai/</link>
-      <description>Research Acceleration View Inside Openai</description>
-      <guid isPermaLink="false">https://openai.com/index/research-acceleration-view-inside-openai/</guid>
-      <category>Research</category>
-      <pubDate>Wed, 16 Dec 2026 22:43:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>Model Misalignment Reporting Framework</title>
-      <link>https://openai.com/index/model-misalignment-reporting-framework/</link>
-      <description>Model Misalignment Reporting Framework</description>
-      <guid isPermaLink="false">https://openai.com/index/model-misalignment-reporting-framework/</guid>
-      <category>Research</category>
-      <pubDate>Wed, 16 Dec 2026 22:43:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>An Alien Mind</title>
-      <link>https://openai.com/index/an-alien-mind/</link>
-      <description>An Alien Mind</description>
-      <guid isPermaLink="false">https://openai.com/index/an-alien-mind/</guid>
-      <category>Research</category>
-      <pubDate>Wed, 16 Dec 2026 22:43:34 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 11:00:38 +0000</pubDate>
     </item>
     <item>
       <title>Reasoning Models Chain of Thought Controllability</title>
@@ -71,7 +39,39 @@
       <description>Reasoning Models Chain of Thought Controllability</description>
       <guid isPermaLink="false">https://openai.com/index/reasoning-models-chain-of-thought-controllability/</guid>
       <category>Research</category>
-      <pubDate>Wed, 16 Dec 2026 22:43:30 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 11:00:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>Research Acceleration View Inside Openai</title>
+      <link>https://openai.com/index/research-acceleration-view-inside-openai/</link>
+      <description>Research Acceleration View Inside Openai</description>
+      <guid isPermaLink="false">https://openai.com/index/research-acceleration-view-inside-openai/</guid>
+      <category>Research</category>
+      <pubDate>Thu, 17 Dec 2026 11:00:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>Model Misalignment Reporting Framework</title>
+      <link>https://openai.com/index/model-misalignment-reporting-framework/</link>
+      <description>Model Misalignment Reporting Framework</description>
+      <guid isPermaLink="false">https://openai.com/index/model-misalignment-reporting-framework/</guid>
+      <category>Research</category>
+      <pubDate>Thu, 17 Dec 2026 11:00:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>An Alien Mind</title>
+      <link>https://openai.com/index/an-alien-mind/</link>
+      <description>An Alien Mind</description>
+      <guid isPermaLink="false">https://openai.com/index/an-alien-mind/</guid>
+      <category>Research</category>
+      <pubDate>Thu, 17 Dec 2026 11:00:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dynamic Weird Machine Programming</title>
+      <link>https://openai.com/index/dynamic-weird-machine-programming/</link>
+      <description>Dynamic Weird Machine Programming</description>
+      <guid isPermaLink="false">https://openai.com/index/dynamic-weird-machine-programming/</guid>
+      <category>Research</category>
+      <pubDate>Thu, 17 Dec 2026 10:58:40 +0000</pubDate>
     </item>
     <item>
       <title>Introducing the Model Spec</title>
