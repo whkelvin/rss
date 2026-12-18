@@ -13,14 +13,7 @@
       <link>https://anthropic.com/research/feed_anthropic_research.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 14:34:29 +0000</lastBuildDate>
-    <item>
-      <title>Early progress on accelerating drug development with Claude</title>
-      <link>https://www.anthropic.com/research/early-progress-drug-development</link>
-      <description>Early progress on accelerating drug development with Claude</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/early-progress-drug-development</guid>
-      <category>Research</category>
-    </item>
+    <lastBuildDate>Fri, 18 Dec 2026 19:24:30 +0000</lastBuildDate>
     <item>
       <title>Progress on provable inference for large language models</title>
       <link>https://www.anthropic.com/research/provable-inference</link>
@@ -145,6 +138,13 @@
       <link>https://www.anthropic.com/research/economic-index-data-release-december-2026</link>
       <description>Anthropic Economic Index data release: December 2026</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/economic-index-data-release-december-2026</guid>
+      <category>Research</category>
+    </item>
+    <item>
+      <title>Progress on FlashProve: New features and improved efficiency</title>
+      <link>https://www.anthropic.com/research/progress-on-flashprove</link>
+      <description>Progress on FlashProve: New features and improved efficiency</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/progress-on-flashprove</guid>
       <category>Research</category>
     </item>
     <item>
