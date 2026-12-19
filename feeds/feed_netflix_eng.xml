@@ -13,7 +13,19 @@
       <link>https://netflixtechblog.com/</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 09:47:07 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:18:44 +0000</lastBuildDate>
+    <item>
+      <title>Generative Recommendation at Netflix with Semantic IDs</title>
+      <link>https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4</link>
+      <description>By Sejoon Oh, Fernando Amat Gil, Evan Smothers, Dan Iter, Mark Thornburg, Dawit Mureja Argaw, Sourabh Medapati, Thea Wang, Ria Verma, Qiuling Xu, Harshit Syal, Ehsan Gholami, Moumita Bhattacharya, and Ashish Rastogi</description>
+      <guid isPermaLink="false">https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4</guid>
+      <category>large-language-models</category>
+      <category>post-training</category>
+      <category>generative-recommendation</category>
+      <category>semantic-id</category>
+      <category>personalization</category>
+      <pubDate>Sat, 19 Dec 2026 11:16:31 +0000</pubDate>
+    </item>
     <item>
       <title>Isolating, observing and controlling AI agents</title>
       <link>https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7</link>
@@ -107,18 +119,6 @@
       <description>Serdar Cellat,Yuchen Xie,Bernadette Marcu,Blaid Burgess,Cody Jarrett,Carlos Pereira,Qing Shi,Samuel Carvajal,Manuel Pamplona,Dorothy Jung,Feiko Ritsema,Benjamin Klein,Alex Woo,Eugene Lok,Anna Pulido,Rebecka Swe,Sanford Holsapple,Ranjith Kumar Shetty</description>
       <guid isPermaLink="false">https://netflixtechblog.com/multi-ratio-video-resizing-for-mobile-feed-and-marketing-2e6b42810f49</guid>
       <pubDate>Mon, 26 Oct 2026 16:01:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>Beyond API Compatibility: Building a Tool to Measure the Blast Radius of Library Changes</title>
-      <link>https://netflixtechblog.com/beyond-api-compatibility-building-a-tool-to-measure-the-blast-radius-of-library-changes-9474f2fd4f90</link>
-      <description>ByRoberto Perez Alcolea, Java Platform Team</description>
-      <guid isPermaLink="false">https://netflixtechblog.com/beyond-api-compatibility-building-a-tool-to-measure-the-blast-radius-of-library-changes-9474f2fd4f90</guid>
-      <category>developer-tools</category>
-      <category>api-design</category>
-      <category>software-engineering</category>
-      <category>code-analysis</category>
-      <category>java</category>
-      <pubDate>Fri, 23 Oct 2026 18:32:51 +0000</pubDate>
     </item>
   </channel>
 </rss>
