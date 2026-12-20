@@ -8,14 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 18:11:56 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 22:02:39 +0000</lastBuildDate>
     <item>
       <title>Research Acceleration Jagged Frontier</title>
       <link>https://openai.com/index/research-acceleration-jagged-frontier/</link>
       <description>Research Acceleration Jagged Frontier</description>
       <guid isPermaLink="false">https://openai.com/index/research-acceleration-jagged-frontier/</guid>
       <category>Research</category>
-      <pubDate>Sun, 20 Dec 2026 18:11:56 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 22:02:39 +0000</pubDate>
     </item>
     <item>
       <title>Advancing Independent Research Ai Alignment</title>
@@ -23,7 +23,7 @@
       <description>Advancing Independent Research Ai Alignment</description>
       <guid isPermaLink="false">https://openai.com/index/advancing-independent-research-ai-alignment/</guid>
       <category>Research</category>
-      <pubDate>Sun, 20 Dec 2026 18:11:56 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 22:02:39 +0000</pubDate>
     </item>
     <item>
       <title>Introducing the Rosalind Academic Plan</title>
@@ -31,23 +31,7 @@
       <description>Introducing the Rosalind Academic Plan</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-the-rosalind-academic-plan/</guid>
       <category>Research</category>
-      <pubDate>Sun, 20 Dec 2026 12:11:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sora 2</title>
-      <link>https://openai.com/index/sora-2/</link>
-      <description>Sora 2</description>
-      <guid isPermaLink="false">https://openai.com/index/sora-2/</guid>
-      <category>Research</category>
-      <pubDate>Sun, 20 Dec 2026 12:11:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Introducing Gpt 6 Sol and Luna</title>
-      <link>https://openai.com/index/introducing-gpt-6-sol-and-luna/</link>
-      <description>Introducing Gpt 6 Sol and Luna</description>
-      <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-sol-and-luna/</guid>
-      <category>Research</category>
-      <pubDate>Sun, 20 Dec 2026 12:11:14 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 20:30:53 +0000</pubDate>
     </item>
     <item>
       <title>Strengthening Societal Resilience With Rosalind Biodefense</title>
@@ -55,7 +39,23 @@
       <description>Strengthening Societal Resilience With Rosalind Biodefense</description>
       <guid isPermaLink="false">https://openai.com/index/strengthening-societal-resilience-with-rosalind-biodefense/</guid>
       <category>Research</category>
-      <pubDate>Sun, 20 Dec 2026 12:11:11 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 20:30:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing Gpt 6 Sol and Luna</title>
+      <link>https://openai.com/index/introducing-gpt-6-sol-and-luna/</link>
+      <description>Introducing Gpt 6 Sol and Luna</description>
+      <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-sol-and-luna/</guid>
+      <category>Research</category>
+      <pubDate>Sun, 20 Dec 2026 20:30:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sora 2</title>
+      <link>https://openai.com/index/sora-2/</link>
+      <description>Sora 2</description>
+      <guid isPermaLink="false">https://openai.com/index/sora-2/</guid>
+      <category>Research</category>
+      <pubDate>Sun, 20 Dec 2026 20:30:44 +0000</pubDate>
     </item>
     <item>
       <title>Gpt 6 Astra</title>
@@ -63,7 +63,7 @@
       <description>Gpt 6 Astra</description>
       <guid isPermaLink="false">https://openai.com/index/gpt-6-astra/</guid>
       <category>Research</category>
-      <pubDate>Sun, 20 Dec 2026 12:11:03 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 20:30:35 +0000</pubDate>
     </item>
     <item>
       <title>Human Oversight of Ai Research</title>
