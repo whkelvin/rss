@@ -13,7 +13,14 @@
       <link>https://netflixtechblog.com/</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 18:30:59 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:10:54 +0000</lastBuildDate>
+    <item>
+      <title>Building a Real-Time Ads Entity Graph</title>
+      <link>https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371</link>
+      <description>By:Gerard Taylor,George Pesmazoglou,Alejandro QuesadaandNathaniel Navarro</description>
+      <guid isPermaLink="false">https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371</guid>
+      <pubDate>Mon, 21 Dec 2026 18:20:37 +0000</pubDate>
+    </item>
     <item>
       <title>Generative Recommendation at Netflix with Semantic IDs</title>
       <link>https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4</link>
@@ -112,13 +119,6 @@
       <category>orchestration</category>
       <category>data-science</category>
       <pubDate>Mon, 26 Oct 2026 17:04:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Multi‑Ratio Video Resizing for Mobile Feed and Marketing</title>
-      <link>https://netflixtechblog.com/multi-ratio-video-resizing-for-mobile-feed-and-marketing-2e6b42810f49</link>
-      <description>Serdar Cellat,Yuchen Xie,Bernadette Marcu,Blaid Burgess,Cody Jarrett,Carlos Pereira,Qing Shi,Samuel Carvajal,Manuel Pamplona,Dorothy Jung,Feiko Ritsema,Benjamin Klein,Alex Woo,Eugene Lok,Anna Pulido,Rebecka Swe,Sanford Holsapple,Ranjith Kumar Shetty</description>
-      <guid isPermaLink="false">https://netflixtechblog.com/multi-ratio-video-resizing-for-mobile-feed-and-marketing-2e6b42810f49</guid>
-      <pubDate>Mon, 26 Oct 2026 16:01:02 +0000</pubDate>
     </item>
   </channel>
 </rss>
