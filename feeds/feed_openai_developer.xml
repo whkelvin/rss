@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 16:12:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:47:26 +0000</lastBuildDate>
     <item>
       <title>Updates for developers building with voice</title>
       <link>https://developers.openai.com/blog/updates-audio-models</link>
