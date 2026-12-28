@@ -13,7 +13,17 @@
       <link>https://netflixtechblog.com/</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:09:57 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 20:32:07 +0000</lastBuildDate>
+    <item>
+      <title>From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog</title>
+      <link>https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4</link>
+      <description>How we rebuilt the platform that runs machine learning over every title Netflix receives — creating assets like artwork, clips and synopses, and extracting insights like tags and maturity ratings — and found that most of our pipeline was waiting.</description>
+      <guid isPermaLink="false">https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4</guid>
+      <category>metaflow</category>
+      <category>artificial-intelligence</category>
+      <category>netflix-conductor</category>
+      <pubDate>Mon, 28 Dec 2026 16:47:45 +0000</pubDate>
+    </item>
     <item>
       <title>Building a Real-Time Ads Entity Graph</title>
       <link>https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371</link>
@@ -107,18 +117,6 @@
       <description>ByShreya S Ramanujam,Yongce Li,Afshine Amidi,Sina Ghiassian,Benjamin Klein.</description>
       <guid isPermaLink="false">https://netflixtechblog.com/fact-checking-at-scale-building-a-more-accurate-and-efficient-synopsis-factuality-system-d7d85859d808</guid>
       <pubDate>Mon, 09 Nov 2026 17:01:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>Making Failure Diagnosis Reliable with Pensive AI</title>
-      <link>https://netflixtechblog.com/making-failure-diagnosis-reliable-with-pensive-ai-6b0811a1c015</link>
-      <description>ByPraneeth Yenugutala,Victor Dusa,Anastasia Samoilova,Megan Ren,Justin Wei,Marcelo Mayworm</description>
-      <guid isPermaLink="false">https://netflixtechblog.com/making-failure-diagnosis-reliable-with-pensive-ai-6b0811a1c015</guid>
-      <category>pensive</category>
-      <category>data-engineering</category>
-      <category>maestros</category>
-      <category>orchestration</category>
-      <category>data-science</category>
-      <pubDate>Mon, 26 Oct 2026 17:04:57 +0000</pubDate>
     </item>
   </channel>
 </rss>
